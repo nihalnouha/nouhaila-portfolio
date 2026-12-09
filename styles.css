@@ -360,6 +360,9 @@ a.contact-item:hover { border-color: var(--accent); }
   .skills-grid, .projects-grid, .edu-grid, .contact-grid, .form-row { grid-template-columns: 1fr; }
   .section { padding: 72px 20px; }
 }
+@media (max-height: 820px) {
+  .scroll-hint { display: none; }
+}
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; transform: none; }
