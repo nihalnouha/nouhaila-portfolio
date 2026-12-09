@@ -20,6 +20,7 @@ const PROJECTS = [
   {
     category: 'Data Engineering',
     title: 'Cloud Lakehouse Architecture — Azure Databricks & Delta Lake',
+    img: 'assets/projects/lakehouse.svg',
     flow: ['Sources', 'Bronze', 'Silver', 'Gold', 'Power BI'],
     desc: 'A medallion lakehouse (bronze / silver / gold) on Azure Databricks and Delta Lake: PySpark and SQL pipelines move raw data into cleaned, conformed and business-ready layers, shipped with CI/CD on Azure DevOps and consumed by Power BI dashboards and predictive models.',
     impact: 'Reliable, versioned data layers from raw ingestion to BI and ML, deployed through CI/CD',
@@ -35,6 +36,7 @@ const PROJECTS = [
   {
     category: 'Data Engineering',
     title: 'Distributed ETL Pipeline — PySpark, Airflow & Docker',
+    img: 'assets/projects/distributed-etl.svg',
     flow: ['Extract', 'PySpark', 'Airflow', 'Load', 'Monitor'],
     desc: 'A distributed ETL pipeline with PySpark processing orchestrated by Apache Airflow, with scheduling and monitoring, running as Dockerized services with supervision and automatic recovery mechanisms.',
     impact: 'Scheduled, monitored and self-recovering pipeline, fully containerized',
@@ -50,6 +52,7 @@ const PROJECTS = [
   {
     category: 'Data Engineering',
     title: 'Unified Data Warehouse — ELT MongoDB → PostgreSQL',
+    img: 'assets/projects/data-warehouse.svg',
     flow: ['MongoDB', 'dlt', 'PostgreSQL', 'dbt', 'Marts'],
     desc: 'Centralization of data from many divisions and departments (Excel files, databases, reports, business applications) into one data warehouse, with an ELT pipeline built on dlt, dbt and Airflow and layered modeling (staging, intermediate, marts).',
     impact: 'One trusted source of truth replacing scattered files and siloed applications',
@@ -65,6 +68,7 @@ const PROJECTS = [
   {
     category: 'Data Science',
     title: 'Sports Analytics Pipeline — Snowflake, dbt & Feature Engineering',
+    img: 'assets/projects/sports-analytics.svg',
     flow: ['Raw data', 'Python', 'Snowflake', 'dbt', 'Features'],
     desc: 'Automated data pipelines for a sports company: Python and SQL ingestion, modeling and transformation in Snowflake with dbt, and exploratory analysis and feature engineering for predictive use cases on performance and engagement.',
     impact: 'Fresher, faster data and ready-to-use features for predictive models',
@@ -80,6 +84,7 @@ const PROJECTS = [
   {
     category: 'Backend & Data Modeling',
     title: 'WeSport — Sports Coaching Platform',
+    img: 'assets/projects/wesport.svg',
     flow: ['App', 'Node.js', 'PostgreSQL', 'Socket.io', 'FCM'],
     desc: 'Data model and real-time features of a sports coaching platform: PostgreSQL schema with a JSONB multi-axis scoring model, player profiles, badges and level progression; real-time chat over WebSocket / Socket.io and push notifications with FCM and BullMQ.',
     impact: 'Flexible scoring model and real-time engagement features, specified through user stories',
@@ -95,6 +100,7 @@ const PROJECTS = [
   {
     category: 'Observability',
     title: 'High-Availability Cloud Data Platform — Monitoring & Observability',
+    img: 'assets/projects/observability.svg',
     flow: ['Services', 'Prometheus', 'Grafana', 'Alerts'],
     desc: 'Contribution to the deployment of a high-availability cloud data platform, with monitoring and observability built on Prometheus and Grafana, and metrics analysis to detect anomalies and anticipate incidents.',
     impact: 'Anomalies spotted from metrics before they turn into incidents',
@@ -110,6 +116,7 @@ const PROJECTS = [
   {
     category: 'Generative AI',
     title: 'NL-to-SQL AI Assistant with Ollama',
+    img: 'assets/projects/nl-to-sql.svg',
     flow: ['Question', 'Local LLM', 'SQL', 'Database', 'Answer'],
     desc: 'A natural-language-to-SQL assistant that turns plain-English questions into SQL queries with a locally hosted LLM via Ollama, runs them against a relational database and returns the answer.',
     impact: 'Lets non-technical users query databases in plain English, fully self-hosted',
@@ -124,6 +131,7 @@ const PROJECTS = [
   {
     category: 'Generative AI',
     title: 'RAG Baseline — Technical Document Q&A',
+    img: 'assets/projects/rag-baseline.svg',
     flow: ['PDFs', 'Chunks', 'Embeddings', 'FAISS', 'LLM'],
     desc: 'A deliberately simple retrieve-then-answer pipeline: technical PDFs are chunked and embedded into FAISS, and the top-matching passages go to an LLM in a single pass. The baseline the agentic version builds on.',
     impact: 'Grounded answers from technical PDFs with the simplest reliable RAG design',
@@ -138,6 +146,7 @@ const PROJECTS = [
   {
     category: 'Generative AI',
     title: 'Multi-Step RAG Agent for Technical Document Q&A',
+    img: 'assets/projects/rag-agent.svg',
     flow: ['Question', 'Agent', 'Retrieve', 'Check', 'Answer'],
     desc: 'The agentic step up from the baseline: a LangChain agent plans, calls a retrieval tool, checks what came back and decides whether to search again before answering — for questions that need several pieces of evidence. Shipped as a Dockerized FastAPI microservice.',
     impact: 'Agentic RAG with tool use, multi-step reasoning and containerized deployment',
@@ -152,6 +161,7 @@ const PROJECTS = [
   {
     category: 'Generative AI',
     title: 'LLM Fine-Tuning for Domain-Specific NLP',
+    img: 'assets/projects/llm-fine-tuning.svg',
     flow: ['Documents', 'Dataset', 'LoRA', 'Model', 'JSON'],
     desc: 'Fine-tuning of pre-trained LLMs with HuggingFace Transformers and LoRA / QLoRA for domain adaptation, and structured information-extraction pipelines from unstructured documents.',
     impact: 'Efficient domain-adapted model producing structured output',
@@ -166,6 +176,7 @@ const PROJECTS = [
   {
     category: 'Generative AI',
     title: 'LangGraph & RAG Orchestration System',
+    img: 'assets/projects/langgraph.svg',
     flow: ['Input', 'LangGraph', 'RAG', 'Agents', 'Report'],
     desc: 'A multi-agent orchestration system using LangGraph for complex AI workflows, with integrated RAG capabilities, automated report generation and cloud deployment.',
     impact: 'Automated end-to-end AI workflow producing structured business reports',
@@ -180,6 +191,7 @@ const PROJECTS = [
   {
     category: 'Generative AI',
     title: 'GenAI Drafting Lab — Generating & Evaluating LLM Output',
+    img: 'assets/projects/genai-eval.svg',
     flow: ['Source', 'LLM draft', 'Rules', 'LLM judge', 'Score'],
     desc: 'An LLM drafts document sections from public source records, and an evaluation pipeline checks every draft against its source: rule-based checks, a second model as judge, repeated drafts for consistency, and errors planted on purpose to test the checks themselves.',
     impact: 'Drafts checked against their source by an evaluation shown to catch planted errors',
@@ -240,11 +252,11 @@ const tagsHtml = (list, max = Infinity) => {
   return shown + (rest > 0 ? `<span class="tag more">+${rest}</span>` : '');
 };
 const coverHtml = (p) => `
-  <div class="cover" style="background:${GRADIENTS[p.category]}">
+  <div class="cover${p.img ? ' has-img' : ''}" style="background:${GRADIENTS[p.category]}">
     <span class="cover-label">${esc(p.category)}</span>
-    <div class="cover-flow">
-      ${p.flow.map((n) => `<span class="cover-node">${esc(n)}</span>`).join('<span class="cover-arrow">→</span>')}
-    </div>
+    ${p.img
+      ? `<img class="cover-img" src="${esc(p.img)}" alt="${esc(p.title)} illustration" loading="lazy" />`
+      : `<div class="cover-flow">${p.flow.map((n) => `<span class="cover-node">${esc(n)}</span>`).join('<span class="cover-arrow">→</span>')}</div>`}
   </div>`;
 const IMPACT_ICON = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>';
 
